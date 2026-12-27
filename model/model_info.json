@@ -1,6 +1,6 @@
 {
   "model_name": "BMW 3 Series (E90) price model",
-  "model_type": "LinearRegression",
+  "model_type": "RandomForestRegressor",
   "target": "price",
   "currency": "PLN",
   "features": [
@@ -39,12 +39,12 @@
       "median": 1995.0
     }
   },
-  "rmse_test": 6821.57,
+  "rmse_test": 6763.3,
   "n_offers": 1788,
   "n_train": 1430,
   "n_test": 358,
   "data_year": 2020,
-  "trained_on": "2026-12-24",
+  "trained_on": "2026-12-27",
   "versions": {
     "python": "3.13.0",
     "scikit-learn": "1.6.1",
