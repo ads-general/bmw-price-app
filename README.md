@@ -4,7 +4,7 @@ A small web app that estimates the asking price of a used BMW 3 Series (E90) fro
 engine capacity and fuel type. Built with scikit-learn and Streamlit as an end-to-end machine learning project: from
 collected listings, through a trained model, to an app anyone can open in a browser.
 
-**Live app:** `https://<your-app-name>.streamlit.app` (replace with your address)
+**Live app:** https://ads-bmw-price.streamlit.app
 
 > Educational project. The model was trained on listings from 2020, so this is not a valuation tool.
 
