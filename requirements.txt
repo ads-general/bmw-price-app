@@ -1,0 +1,9 @@
+# The model file works only with the library versions it was saved with.
+# Confirm these versions with the "library versions" cell of the notebook
+# on the day you save the model, and update this file when you retrain it.
+scikit-learn==1.6.1
+pandas==2.2.3
+numpy==2.4.6
+joblib==1.6.0
+# Streamlit is not part of the model, so a minimum version is enough.
+streamlit>=1.40
