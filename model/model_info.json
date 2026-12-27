@@ -1,0 +1,55 @@
+{
+  "model_name": "BMW 3 Series (E90) price model",
+  "model_type": "LinearRegression",
+  "target": "price",
+  "currency": "PLN",
+  "features": [
+    "production_year",
+    "mileage",
+    "engine_capacity",
+    "fuel_type"
+  ],
+  "numeric_features": [
+    "production_year",
+    "mileage",
+    "engine_capacity"
+  ],
+  "categorical_features": [
+    "fuel_type"
+  ],
+  "fuel_types": [
+    "Diesel",
+    "Petrol",
+    "Petrol + LPG"
+  ],
+  "ranges": {
+    "production_year": {
+      "min": 2005.0,
+      "max": 2012.0,
+      "median": 2008.0
+    },
+    "mileage": {
+      "min": 52000.0,
+      "max": 394000.0,
+      "median": 219050.0
+    },
+    "engine_capacity": {
+      "min": 1598.0,
+      "max": 2999.0,
+      "median": 1995.0
+    }
+  },
+  "rmse_test": 6821.57,
+  "n_offers": 1788,
+  "n_train": 1430,
+  "n_test": 358,
+  "data_year": 2020,
+  "trained_on": "2026-12-24",
+  "versions": {
+    "python": "3.13.0",
+    "scikit-learn": "1.6.1",
+    "pandas": "2.2.3",
+    "numpy": "2.4.6",
+    "joblib": "1.6.0"
+  }
+}
