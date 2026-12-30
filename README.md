@@ -24,13 +24,15 @@ collected listings, through a trained model, to an app anyone can open in a brow
 | --- | --- |
 | Data | 1,788 listings of BMW 3 Series (E90), Poland, 2020 (after removing outliers) |
 | Features | production year, mileage, engine capacity, fuel type |
-| Algorithm | linear regression (scikit-learn) |
+| Algorithm | random forest (scikit-learn) |
 | Error on test data (RMSE) | about 6,800 PLN |
 
 Limitations: asking prices from 2020, no information about condition, equipment or accident history, and a typical error
 of several thousand PLN. The training data is not part of this repository.
 
 ## Run locally
+
+Use Python 3.11, 3.12 or 3.13: the pinned library versions do not all have ready packages outside this range.
 
 ```bash
 python -m venv .venv
